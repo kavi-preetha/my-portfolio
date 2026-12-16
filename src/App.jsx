@@ -415,7 +415,7 @@ function App() {
 
     <div className="certificate-card">
       <img
-        src="/public/Images/WhatsApp Image 2026-12-16 at 4.34.25 PM.jpeg"
+        src="public/Images/ibm-certificate.jpeg"
         alt="CODTECH Internship Certificate"
       />
       <div className="certificate-info">
@@ -426,7 +426,7 @@ function App() {
 
     <div className="certificate-card">
       <img
-        src="public/Images/WhatsApp Image 2026-12-16 at 4.34.26 PM.jpeg"
+        src="public/Images/infosys-certificate.jpeg"
         alt="Cloudlogic Internship Certificate"
       />
       <div className="certificate-info">
@@ -436,7 +436,7 @@ function App() {
     </div>
     <div className="certificate-card">
       <img
-        src="public/Images/WhatsApp Image 2026-12-16 at 4.33.38 PM.jpeg"
+        src="public/Images/cisco-certificate.jpeg"
         alt="CODTECH Internship Certificate"
       />
       <div className="certificate-info">
@@ -444,7 +444,7 @@ function App() {
         <span>Cisco · July 2025</span>
       </div>
     </div>
-    
+
 
   </div>
 </section>
