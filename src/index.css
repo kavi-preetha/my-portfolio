@@ -1,0 +1,18 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  background: #080a0b;
+}
+
+::selection {
+  background: #65e6d0;
+  color: #080a0b;
+}
