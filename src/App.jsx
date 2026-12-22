@@ -415,7 +415,7 @@ function App() {
 
     <div className="certificate-card">
       <img
-        src="public/Images/ibm-certificate.jpeg"
+        src="/Images/ibm-certificate.jpeg"
         alt="CODTECH Internship Certificate"
       />
       <div className="certificate-info">
@@ -426,7 +426,7 @@ function App() {
 
     <div className="certificate-card">
       <img
-        src="public/Images/infosys-certificate.jpeg"
+        src="/Images/infosys-certificate.jpeg"
         alt="Cloudlogic Internship Certificate"
       />
       <div className="certificate-info">
@@ -436,7 +436,7 @@ function App() {
     </div>
     <div className="certificate-card">
       <img
-        src="public/Images/cisco-certificate.jpeg"
+        src="/Images/cisco-certificate.jpeg"
         alt="CODTECH Internship Certificate"
       />
       <div className="certificate-info">
@@ -496,3 +496,4 @@ function App() {
 }
 
 export default App;
+// Testing Vercel automatic deployment
