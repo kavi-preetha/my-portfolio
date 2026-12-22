@@ -415,6 +415,17 @@ function App() {
 
     <div className="certificate-card">
       <img
+        src="/Images/wipro-certificate.jpeg"
+        alt="CODTECH Internship Certificate"
+      />
+      <div className="certificate-info">
+        <h3>Java Full Stack</h3>
+        <span>Wipro TalentNext · July - Oct 2026</span>
+      </div>
+    </div>
+
+    <div className="certificate-card">
+      <img
         src="/Images/ibm-certificate.jpeg"
         alt="CODTECH Internship Certificate"
       />
@@ -443,6 +454,7 @@ function App() {
         <h3>Python Essentials</h3>
         <span>Cisco · July 2025</span>
       </div>
+      
     </div>
 
 
@@ -465,11 +477,11 @@ function App() {
         </p>
 
         <div className="contact-buttons">
-          <a href="mailto:yourmail@gmail.com" className="primary-btn">
+          <a href="kavipreetha13m@gmail.com" className="primary-btn">
             Email Me
           </a>
           <a
-            href="https://linkedin.com/"
+            href="www.linkedin.com/in/kavipreetha-m13"
             target="_blank"
             rel="noreferrer"
             className="secondary-btn"
@@ -477,7 +489,7 @@ function App() {
             LinkedIn
           </a>
           <a
-            href="https://github.com/"
+            href="https://github.com/kavi-preetha"
             target="_blank"
             rel="noreferrer"
             className="secondary-btn"
