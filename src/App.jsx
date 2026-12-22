@@ -29,6 +29,7 @@ const skillGroups = [
 
 function App() {
   const [active, setActive] = useState("home");
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
   const sections = menuItems
@@ -57,11 +58,13 @@ function App() {
 }, []);
 
   const goToSection = (id) => {
-    setActive(id);
-    document.getElementById(id)?.scrollIntoView({
-      behavior: "smooth",
-    });
-  };
+  setActive(id);
+  setMenuOpen(false);
+
+  document.getElementById(id)?.scrollIntoView({
+    behavior: "smooth",
+  });
+};
 
   return (
     <>
@@ -78,19 +81,31 @@ function App() {
 
     <div className="portfolio">
       {/* NAVIGATION */}
-      <nav className="navbar">
-        <div className="nav-links">
-          {menuItems.map((item) => (
-            <button
-              key={item.id}
-              className={active === item.id ? "nav-link active" : "nav-link"}
-              onClick={() => goToSection(item.id)}
-            >
-              {item.name}
-            </button>
-          ))}
-        </div>
-      </nav>
+<nav className="navbar">
+
+  {/* Mobile Hamburger Button */}
+  <button
+    className="mobile-menu-toggle"
+    onClick={() => setMenuOpen(!menuOpen)}
+    aria-label="Toggle navigation menu"
+    aria-expanded={menuOpen}
+  >
+    {menuOpen ? "✕" : "☰"}
+  </button>
+
+  <div className={`nav-links ${menuOpen ? "mobile-open" : ""}`}>
+    {menuItems.map((item) => (
+      <button
+        key={item.id}
+        className={active === item.id ? "nav-link active" : "nav-link"}
+        onClick={() => goToSection(item.id)}
+      >
+        {item.name}
+      </button>
+    ))}
+  </div>
+
+</nav>
 
       {/* HOME */}
       <section id="home" className="hero section">
